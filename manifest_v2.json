@@ -1,0 +1,192 @@
+{
+  "item": {
+    "id": "com.yantian.mahjongfree",
+    "restype": "quick_app",
+    "name": "麻将小游戏",
+    "description": "单机麻将：大众麻将 / 广东麻将 / 四川麻将 / 贵州捉鸡，龙七对、七对、金钩钓、碰碰胡、混一色、清一色、大三元、抢杠胡、杠上开花、海底捞月、十三幺等番型，AI 难度可调。离线单机，不联网、无广告、无内购。启动时显示可选的加群提示，可直接跳过继续游戏，不影响任何功能；输入提示码仅用于关闭后续提醒。",
+    "preview": [
+      "preview1.png",
+      "preview2.png",
+      "preview3.png",
+      "preview4.png",
+      "preview5.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "yantian",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws3": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmrw5": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.2.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "《麻将小游戏》V1.2.7 更新：\n1. 免费完整版，离线单机，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
